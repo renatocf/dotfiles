@@ -20,7 +20,6 @@
 [merge]
   stat = true
   tool = vimdiff
-  conflictStyle = zdiff3
 [mergetool]
   prompt = false
 [commit]

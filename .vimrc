@@ -26,6 +26,7 @@ set encoding=utf8         " Use UTF-8 as the default encoding
 set updatetime=300        " Smaller updatetime for CursorHold
 set background=dark       " Set dark background by default
 set clipboard=unnamedplus " Allow copying to system clipboard
+set iskeyword+=-          " Add words with hyphen to autocomplete
 
 if has('nvim')
   set inccommand=nosplit " Realtime changes for ex commands

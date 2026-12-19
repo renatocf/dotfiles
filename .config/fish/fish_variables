@@ -13,4 +13,4 @@ SETUVAR _fisher_jorgebucaran_2F_fisher_files:\x7e/\x2econfig/fish/functions/fish
 SETUVAR _fisher_plugins:jorgebucaran/fisher
 SETUVAR _fisher_upgraded_to_4_4:\x1d
 SETUVAR fish_greeting:Bem\x2dvindo\x20ao\x20fish\x2c\x20o\x20friendly\x20interactive\x20shell
-SETUVAR fish_user_paths:/usr/sbin\x1e/home/renatocf/\x2econfig/fish/bin\x1e/home/renatocf/\x2efzf/bin
+SETUVAR fish_user_paths:/home/renatocf/\x2elocal/share/JetBrains/Toolbox\x1e/usr/sbin\x1e/home/renatocf/\x2econfig/fish/bin\x1e/home/renatocf/\x2efzf/bin

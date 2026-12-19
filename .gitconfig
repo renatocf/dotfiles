@@ -79,10 +79,12 @@
 ; Delta
 [core]
   pager = delta
+  attributesfile = ~/.gitattributes
 [delta]
   navigate = true
   dark = true
   theme = base16-256
+  file-style = "raw"
 [interactive]
   diffFilter = delta --color-only
 
